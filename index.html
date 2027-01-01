@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>मेधारोहम् · Medharoham · झारखंड के विद्यार्थियों के लिए</title>
+<meta name="description" content="झारखंड के विद्यार्थियों के लिए निःशुल्क पढ़ाई: कक्षा 6 से 10 (हिन्दी और अंग्रेज़ी), कक्षा 11 से स्नातक कला (हिन्दी), और झारखंड प्रतियोगी परीक्षाएँ (हिन्दी)। Free notes, practice questions and tests for Jharkhand students.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>
+:root{color-scheme:light;--bg:#f6f8f2;--ink:#17201a;--mute:#56615a;--panel:#ffffff;--line:#d8e2d3;--brand:#1f6b45;--brand2:#14532d;--accent:#e0671b;--band:#1f6b45;--bandink:#f3fbf5;--ok:#137a46;--bad:#b42318;--okbg:#dcf3e5;--badbg:#fde4e1;--expbg:#f1f7ff;--expline:#9cc3ea;--hov:#0000000f}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1712;--ink:#e7efe9;--mute:#a7b5ac;--panel:#17221b;--line:#2b3b31;--brand:#5fc28d;--brand2:#8fe0b3;--band:#123522;--bandink:#e7f6ec;--ok:#6ad49c;--bad:#ff8b80;--okbg:#173b27;--badbg:#45201c;--expbg:#132230;--expline:#2f5677;--hov:#ffffff14}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1712;--ink:#e7efe9;--mute:#a7b5ac;--panel:#17221b;--line:#2b3b31;--brand:#5fc28d;--brand2:#8fe0b3;--band:#123522;--bandink:#e7f6ec;--ok:#6ad49c;--bad:#ff8b80;--okbg:#173b27;--badbg:#45201c;--expbg:#132230;--expline:#2f5677;--hov:#ffffff14}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans Devanagari","Nirmala UI","Mangal","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:var(--brand2)}
+h1,h2,h3{line-height:1.25;margin:0 0 .45em}
+h1{font-size:clamp(28px,5vw,44px)}h2{font-size:clamp(22px,3.4vw,30px)}h3{font-size:19px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{background:var(--band);color:var(--bandink);position:sticky;top:0;z-index:20}
+.hw{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 14px;flex-wrap:wrap}
+.brand{color:var(--bandink);text-decoration:none;font-weight:800;font-size:20px;display:flex;align-items:center;gap:8px}
+.brand small{font-weight:600;opacity:.8;font-size:13px}
+.logo{width:28px;height:28px;border-radius:7px;background:linear-gradient(160deg,#f6a04d 0 40%,#e0671b 40% 60%,#2f8f5b 60%)}
+.hctl{margin-left:auto;display:flex;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1.5px solid var(--bandink);border-radius:9px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--bandink);font-weight:700;padding:4px 11px;min-height:36px;cursor:pointer;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--bandink);color:var(--band)}
+.icob{min-height:36px;min-width:40px;background:transparent;color:var(--bandink);border:1.5px solid var(--bandink);border-radius:9px;cursor:pointer;font-size:16px}
+nav{width:100%;display:flex;gap:2px;flex-wrap:wrap}
+nav a{color:var(--bandink);text-decoration:none;padding:6px 10px;border-radius:8px;font-weight:600;font-size:15px}
+nav a:hover{background:#ffffff22}nav a[aria-current]{background:#ffffff33}
+main{max-width:1100px;margin:0 auto;padding:18px 14px 40px}
+.hero{padding:10px 0 18px}
+.hero p{color:var(--mute);font-size:18px;max-width:760px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:block;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--brand);box-shadow:0 2px 10px #0000000f}
+.card .k{color:var(--mute);font-size:14px}
+.card.off{opacity:.55}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:99px;background:var(--okbg);color:var(--ok);margin-right:6px}
+.crumb{font-size:14px;color:var(--mute);margin-bottom:8px}.crumb a{color:var(--mute)}
+.chl{list-style:none;padding:0;margin:0}
+.chl li{border-top:1px solid var(--line)}.chl li:first-child{border-top:0}
+.chl a{display:flex;gap:10px;align-items:center;padding:10px 4px;text-decoration:none;color:inherit}
+.chl a:hover{background:var(--hov)}
+.chl .n{min-width:34px;height:34px;border-radius:9px;background:var(--okbg);color:var(--ok);display:grid;place-items:center;font-weight:800}
+.chl .s{margin-left:auto;font-size:14px;color:var(--mute);white-space:nowrap}
+.tabs{display:flex;gap:6px;margin:10px 0 16px;flex-wrap:wrap}
+.tabs button,.btn{border:1.5px solid var(--brand);background:transparent;color:var(--brand2);font-weight:700;border-radius:10px;padding:7px 16px;min-height:42px;cursor:pointer;font-size:16px}
+.tabs button[aria-pressed=true],.btn.p{background:var(--brand);color:#fff}
+.notes{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 18px 12px}
+.notes h3{margin-top:1.2em;color:var(--brand2);font-size:21px;border-bottom:2px solid var(--line);padding-bottom:4px}
+.notes h4{margin:1em 0 .4em;font-size:18px}
+.call{background:var(--expbg);border-left:4px solid var(--expline);padding:9px 13px;border-radius:8px;margin:.6em 0 1em}
+.ov{font-size:18px}.obj{background:var(--okbg);border-radius:12px;padding:10px 16px;margin:0 0 14px}
+.kt{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-bottom:16px}
+.kt div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.ans{margin-top:8px}.lvl{font-size:12px;font-weight:700;color:var(--mute);margin-left:6px}
+.book{color:var(--mute);font-size:15px;margin-top:-6px}
+.notes table{border-collapse:collapse;width:100%;margin:.4em 0 1em;font-size:15.5px}
+.notes th,.notes td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.notes th{background:var(--okbg)}
+.tw{overflow-x:auto}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.q .qt{font-weight:600;margin-bottom:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:transparent;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0;color:inherit;font-size:16px;cursor:pointer;min-height:44px}
+.opt b{min-width:22px}
+.opt:hover:not(:disabled){border-color:var(--brand)}
+.opt.sel{border-color:var(--brand);background:var(--hov)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.exp{background:var(--expbg);border-left:4px solid var(--expline);padding:8px 12px;border-radius:8px;margin-top:8px;font-size:15.5px}
+.bar{position:sticky;top:96px;z-index:5;background:var(--bg);display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:12px}
+.timer{font-weight:800;font-variant-numeric:tabular-nums;font-size:20px}
+.score{font-size:28px;font-weight:800;color:var(--brand2)}
+.note{color:var(--mute);font-size:14.5px}
+footer{max-width:1100px;margin:0 auto;padding:20px 14px 30px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+table.pr{border-collapse:collapse;width:100%}table.pr td,table.pr th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left}
+@media(max-width:640px){.bar{top:118px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hw">
+  <a class="brand" href="#home"><i class="logo" aria-hidden="true"></i><span>मेधारोहम् <small>Medharoham</small></span></a>
+  <div class="hctl">
+   <div class="seg" role="group" aria-label="भाषा / Language"><button id="l-hi" aria-pressed="true">हिन्दी</button><button id="l-en" aria-pressed="false">English</button></div>
+   <button class="icob" id="theme" title="Theme">◐</button>
+  </div>
+  <nav id="nav"></nav>
+ </div>
+</header>
+<main id="app"><p>लोड हो रहा है… / Loading…</p></main>
+<footer id="foot"></footer>
+<noscript><p style="padding:20px">यह साइट चलाने के लिए जावास्क्रिप्ट चालू करें। Please turn on JavaScript to use this site.</p></noscript>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get:(k,d)=>{try{const v=localStorage.getItem('mdh-'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem('mdh-'+k,JSON.stringify(v))}catch(e){}}};
+let LANG=LS.get('lang','hi'),CAT=null,IDX=null,tick=null;const CH={};
+const UI={
+ home:['होम','Home'],progress:['मेरी प्रगति','My progress'],
+ tag:['ज्ञान की ऊँचाई तक, झारखंड के हर विद्यार्थी के लिए','Climbing higher in learning, for every student of Jharkhand'],
+ intro:['कक्षा 6 से 10, कक्षा 11 से स्नातक (कला) और झारखंड की प्रतियोगी परीक्षाओं के लिए निःशुल्क नोट्स, अभ्यास प्रश्न और टेस्ट।','Free notes, practice questions and tests for class 6 to 10, class 11 to graduation (Arts) and Jharkhand competitive exams.'],
+ chapters:['अध्याय','chapters'],questions:['प्रश्न','questions'],adding:['अध्याय जोड़े जा रहे हैं','Chapters being added'],
+ notes:['नोट्स','Notes'],practice:['बहुविकल्पी अभ्यास','MCQ practice'],test:['टेस्ट','Test'],revise:['मुख्य शब्द व सारांश','Key terms & summary'],qa:['लघु व दीर्घ उत्तरीय','Short & long answers'],
+ obj:['इस अध्याय के बाद आप','After this chapter you will be able to'],kt:['मुख्य शब्द','Key terms'],sum:['त्वरित दोहराव','Quick revision'],marks:['अंक','marks'],
+ showans:['उत्तर देखें','Show answer'],hideans:['उत्तर छिपाएँ','Hide answer'],short:['लघु उत्तरीय प्रश्न','Short answer questions'],long:['दीर्घ उत्तरीय प्रश्न','Long answer questions'],
+ easy:['सरल','easy'],medium:['मध्यम','medium'],hard:['कठिन','hard'],
+ hionly:['यह भाग केवल हिन्दी में है।','This part is in Hindi only.'],
+ start:['टेस्ट शुरू करें','Start test'],submit:['जमा करें','Submit'],retry:['फिर से दें','Try again'],
+ testinfo:['हर प्रश्न के लिए 1 मिनट। कोई ऋणात्मक अंक नहीं। समय पूरा होने पर टेस्ट अपने आप जमा हो जाएगा।','1 minute per question. No negative marking. The test submits itself when time runs out.'],
+ yourscore:['आपके अंक','Your score'],best:['सर्वश्रेष्ठ','Best'],read:['पढ़ा','Read'],
+ markread:['पढ़ लिया','Mark as read'],noprog:['अभी कोई प्रगति नहीं। कोई अध्याय पढ़ें या टेस्ट दें।','No progress yet. Read a chapter or take a test.'],
+ saved:['आपकी प्रगति इसी ब्राउज़र में सहेजी जाती है।','Your progress is saved in this browser.'],
+ notfound:['यह पेज नहीं मिला।','Page not found.'],left:['शेष समय','Time left'],answered:['उत्तर दिए','Answered'],
+ foot:['मेधारोहम् झारखंड के विद्यार्थियों के लिए एक निःशुल्क अध्ययन साइट है। यह झारखंड अधिविद्य परिषद (JAC), जेपीएससी या जेएसएससी से संबद्ध नहीं है।','Medharoham is a free study site for Jharkhand students. It is not affiliated with the Jharkhand Academic Council (JAC), JPSC or JSSC.'],
+ chap:['अध्याय','Chapter'],reset:['प्रगति मिटाएँ','Clear progress'],resetq:['क्या आप इस ब्राउज़र की पूरी प्रगति मिटाना चाहते हैं?','Clear all progress saved in this browser?']
+};
+const t=k=>(UI[k]||[k,k])[LANG==='en'?1:0];
+const tl=o=>o?(o[LANG]||o.hi||o.en||''):'';
+let PR=LS.get('progress',{});const saveP=()=>LS.set('progress',PR);
+function md(src){
+ const L=esc(src).split('\n'),out=[];let i=0;
+ const inl=s=>s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+ while(i<L.length){const l=L[i];
+  if(/^### /.test(l)){out.push('<h4>'+inl(l.slice(4))+'</h4>');i++;continue}
+  if(/^## /.test(l)){out.push('<h3>'+inl(l.slice(3))+'</h3>');i++;continue}
+  if(/^&gt; ?/.test(l)){const b=[];while(i<L.length&&/^&gt; ?/.test(L[i]))b.push(inl(L[i++].replace(/^&gt; ?/,'')));out.push('<div class="call">'+b.join('<br>')+'</div>');continue}
+  if(/^\d+\. /.test(l)){let h='<ol>';while(i<L.length&&/^\d+\. /.test(L[i]))h+='<li>'+inl(L[i++].replace(/^\d+\. /,''))+'</li>';out.push(h+'</ol>');continue}
+  if(/^\|/.test(l)){const rows=[];while(i<L.length&&/^\|/.test(L[i]))rows.push(L[i++]);
+   const cells=r=>r.replace(/^\||\|$/g,'').split('|').map(c=>inl(c.trim()));
+   let h='<div class="tw"><table><thead><tr>'+cells(rows[0]).map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>';
+   rows.slice(1).filter(r=>!/^\|[\s|:-]+\|?$/.test(r)).forEach(r=>{h+='<tr>'+cells(r).map(c=>'<td>'+c+'</td>').join('')+'</tr>'});
+   out.push(h+'</tbody></table></div>');continue}
+  if(/^- /.test(l)){let h='<ul>';while(i<L.length&&/^- /.test(L[i]))h+='<li>'+inl(L[i++].slice(2))+'</li>';out.push(h+'</ul>');continue}
+  if(!l.trim()){i++;continue}
+  let p=[];while(i<L.length&&L[i].trim()&&!/^(##|\||- |&gt;|\d+\. )/.test(L[i]))p.push(inl(L[i++]));out.push('<p>'+p.join('<br>')+'</p>')}
+ return out.join('');
+}
+async function getJ(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(u);return r.json()}
+async function chapter(id){if(!CH[id])CH[id]=await getJ('data/ch/'+encodeURIComponent(id)+'.json');return CH[id]}
+const sec=id=>CAT.sections.find(s=>s.id===id);
+const chOf=(s,l,sub)=>IDX.chapters.filter(c=>c.section===s&&(!l||c.level===l)&&(!sub||c.subject===sub));
+const cLang=s=>sec(s).langs.includes(LANG)?LANG:sec(s).langs[0];
+function setLang(l){LANG=l;LS.set('lang',l);document.documentElement.lang=l;$('l-hi').setAttribute('aria-pressed',l==='hi');$('l-en').setAttribute('aria-pressed',l==='en');route()}
+$('l-hi').onclick=()=>setLang('hi');$('l-en').onclick=()=>setLang('en');
+$('theme').onclick=()=>{const c=document.documentElement.dataset.theme,dark=c?c==='dark':matchMedia('(prefers-color-scheme:dark)').matches;document.documentElement.dataset.theme=dark?'light':'dark';LS.set('theme',document.documentElement.dataset.theme)};
+{const th=LS.get('theme',null);if(th)document.documentElement.dataset.theme=th}
+function chrome(cur){
+ $('nav').innerHTML=[['home',t('home')],...CAT.sections.map(s=>['s='+s.id,tl(s.title)]),['progress',t('progress')]].map(([h,x])=>'<a href="#'+h+'"'+(cur===h?' aria-current="page"':'')+'>'+esc(x)+'</a>').join('');
+ $('foot').innerHTML='<p>'+esc(t('foot'))+'</p><p>'+esc(t('saved'))+'</p>';
+}
+function homeV(){
+ const n=IDX.chapters.length,q=IDX.chapters.reduce((a,c)=>a+c.nq,0);
+ return '<div class="hero"><h1>मेधारोहम्</h1><h2 style="font-weight:600">'+esc(t('tag'))+'</h2><p>'+esc(t('intro'))+'</p><p><span class="pill">'+n+' '+esc(t('chapters'))+'</span><span class="pill">'+q+' '+esc(t('questions'))+'</span></p></div><div class="grid">'+
+ CAT.sections.map(s=>{const k=chOf(s.id).length;return '<a class="card" href="#s='+s.id+'"><h3>'+esc(tl(s.title))+'</h3><p>'+esc(tl(s.blurb))+'</p><div class="k">'+k+' '+esc(t('chapters'))+'</div></a>'}).join('')+'</div>';
+}
+function secV(sid){const s=sec(sid);if(!s)return nf();
+ let h='<div class="crumb"><a href="#home">'+esc(t('home'))+'</a> › '+esc(tl(s.title))+'</div><h2>'+esc(tl(s.title))+'</h2><p>'+esc(tl(s.blurb))+(s.langs.length===1&&LANG==='en'?' '+esc(t('hionly')):'')+'</p><div class="grid">';
+ s.levels.forEach(l=>{const cs=chOf(sid,l.id);h+='<a class="card'+(cs.length?'':' off')+'" href="#l='+sid+'/'+l.id+'"><h3>'+esc(tl(l.title))+'</h3><div class="k">'+(cs.length?cs.length+' '+esc(t('chapters'))+' · '+cs.reduce((a,c)=>a+c.nq,0)+' '+esc(t('questions')):esc(t('adding')))+'</div></a>'});
+ return h+'</div>';
+}
+function levelV(sid,lid){const s=sec(sid),l=s&&s.levels.find(x=>x.id===lid);if(!l)return nf();
+ let h='<div class="crumb"><a href="#home">'+esc(t('home'))+'</a> › <a href="#s='+sid+'">'+esc(tl(s.title))+'</a> › '+esc(tl(l.title))+'</div><h2>'+esc(tl(l.title))+'</h2><div class="grid">';
+ s.subjects.filter(x=>!l.subjects||l.subjects.includes(x.id)).forEach(sub=>{const cs=chOf(sid,lid,sub.id);
+  h+='<div class="card'+(cs.length?'':' off')+'"><h3>'+esc(tl(sub.title))+'</h3>'+(cs.length?'<ul class="chl">'+cs.map(c=>{const p=PR[c.id]||{};return '<li><a href="#c='+encodeURIComponent(c.id)+'"><span class="n">'+c.no+'</span><span>'+esc(c.title[cLang(sid)]||tl(c.title))+'</span><span class="s">'+(p.best!=null?esc(t('best'))+' '+p.best+'/'+c.nq:(p.read?'✓ '+esc(t('read')):''))+'</span></a></li>'}).join('')+'</ul>':'<div class="k">'+esc(t('adding'))+'</div>')+'</div>'});
+ return h+'</div>';
+}
+let TAB='notes';
+async function chapV(id,tab){
+ const m=IDX.chapters.find(c=>c.id===id);if(!m)return nf();
+ const c=await chapter(id),s=sec(c.section),l=s.levels.find(x=>x.id===c.level),sub=s.subjects.find(x=>x.id===c.subject),L=cLang(c.section);
+ TAB=tab||TAB;clearInterval(tick);
+ let h='<div class="crumb"><a href="#home">'+esc(t('home'))+'</a> › <a href="#s='+s.id+'">'+esc(tl(s.title))+'</a> › <a href="#l='+s.id+'/'+l.id+'">'+esc(tl(l.title))+'</a> › '+esc(tl(sub.title))+'</div>'+
+ '<h2>'+esc(t('chap'))+' '+c.no+': '+esc(c.title[L])+'</h2>'+(c.book?'<p class="book">'+esc(tl2(c.book,L))+'</p>':'')+(L!==LANG?'<p class="note">'+esc(t('hionly'))+'</p>':'')+
+ '<div class="tabs" role="tablist">'+['notes','revise','practice','qa','test'].filter(k=>k!=='revise'||c.keyterms||c.summary).filter(k=>k!=='qa'||(c.short||[]).length||(c.long||[]).length).map(k=>'<button data-tab="'+k+'" aria-pressed="'+(TAB===k)+'">'+esc(t(k))+'</button>').join('')+'</div><div id="tabc"></div>';
+ $('app').innerHTML=h;
+ document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{TAB=b.dataset.tab;chapV(id)});
+ const box=$('tabc'),MQ=c.mcq||c.qs||[];
+ if(TAB==='notes'){const p=PR[id]||{};box.innerHTML=(c.overview?'<p class="ov">'+esc(tl2(c.overview,L))+'</p>':'')+(c.objectives?'<div class="obj"><strong>'+esc(t('obj'))+'</strong><ul>'+(c.objectives[L]||[]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>':'')+'<article class="notes">'+md(c.notes[L])+'</article><p style="margin-top:14px"><button class="btn'+(p.read?'':' p')+'" id="mr">'+(p.read?'✓ '+esc(t('read')):esc(t('markread')))+'</button> <button class="btn" id="go-pr">'+esc(t('practice'))+' →</button></p>';
+  $('mr').onclick=()=>{PR[id]=Object.assign(PR[id]||{},{read:true,at:Date.now()});saveP();chapV(id)};$('go-pr').onclick=()=>{TAB='practice';chapV(id);scrollTo(0,0)}}
+ else if(TAB==='revise'){box.innerHTML=(c.keyterms?'<h3>'+esc(t('kt'))+'</h3><div class="kt">'+c.keyterms.map(k=>{const b=k[L]||k.hi;return '<div><strong>'+esc(b.term)+'</strong><br>'+esc(b.def)+'</div>'}).join('')+'</div>':'')+(c.summary?'<h3>'+esc(t('sum'))+'</h3><article class="notes">'+md(tl2(c.summary,L))+'</article>':'')}
+ else if(TAB==='qa'){const sec2=(arr,h)=>arr&&arr.length?'<h3>'+esc(h)+'</h3>'+arr.map((q,i)=>{const b=q[L]||q.hi;return '<div class="q"><div class="qt">'+(i+1)+'. '+esc(b.q)+(q.marks?'<span class="lvl">['+q.marks+' '+esc(t('marks'))+']</span>':'')+'</div><button class="btn sa">'+esc(t('showans'))+'</button><div class="ans notes" hidden>'+md(b.a)+'</div></div>'}).join(''):'';
+  box.innerHTML=sec2(c.short,t('short'))+sec2(c.long,t('long'));box.querySelectorAll('.sa').forEach(b=>b.onclick=()=>{const a=b.nextElementSibling;a.hidden=!a.hidden;b.textContent=a.hidden?t('showans'):t('hideans')})}
+ else if(TAB==='practice'){box.innerHTML=MQ.map((q,i)=>qCard(q,i,L,'pr')).join('');
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const qi=+b.dataset.q,o=+b.dataset.o,q=MQ[qi],card=b.closest('.q');
+   card.querySelectorAll('.opt').forEach(x=>{x.disabled=true;const xo=+x.dataset.o;if(xo===q.ans)x.classList.add('ok');else if(xo===o)x.classList.add('bad')});
+   card.insertAdjacentHTML('beforeend','<div class="exp">'+(o===q.ans?'✓ ':'✗ ')+esc(tl2(q.exp,L))+'</div>')})}
+ else testIntro(MQ,id,L,box);
+}
+const tl2=(o,L)=>o?(o[L]||o.hi||o.en||''):'';
+function qCard(q,i,L,mode){const b=q[L]||q.hi;
+ return '<div class="q" id="q'+i+'"><div class="qt">'+(i+1)+'. '+esc(b.q)+(q.level?'<span class="lvl">'+esc(t(q.level))+'</span>':'')+'</div>'+b.opts.map((o,j)=>'<button class="opt" data-q="'+i+'" data-o="'+j+'"><b>'+'ABCDE'[j]+'.</b><span>'+esc(o)+'</span></button>').join('')+'</div>'}
+function testIntro(QS,id,L,box){const p=PR[id]||{};
+ box.innerHTML='<div class="q"><p>'+QS.length+' '+esc(t('questions'))+' · '+QS.length+' min</p><p class="note">'+esc(t('testinfo'))+'</p>'+(p.best!=null?'<p>'+esc(t('best'))+': '+p.best+'/'+QS.length+'</p>':'')+'<button class="btn p" id="ts">'+esc(t('start'))+'</button></div>';
+ $('ts').onclick=()=>runTest(QS,id,L,box)}
+function runTest(QS,id,L,box){
+ const ans=new Array(QS.length).fill(null),end=Date.now()+QS.length*60000;
+ box.innerHTML='<div class="bar"><span>'+esc(t('left'))+': <span class="timer" id="tm"></span></span><span id="cnt"></span><button class="btn p" id="sub" style="margin-left:auto">'+esc(t('submit'))+'</button></div>'+QS.map((q,i)=>qCard(q,i,L,'t')).join('')+'<p><button class="btn p" id="sub2">'+esc(t('submit'))+'</button></p>';
+ const upd=()=>{$('cnt').textContent=t('answered')+': '+ans.filter(x=>x!==null).length+'/'+ans.length};upd();
+ box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const qi=+b.dataset.q;ans[qi]=+b.dataset.o;b.closest('.q').querySelectorAll('.opt').forEach(x=>x.classList.toggle('sel',x===b));upd()});
+ const fin=()=>{clearInterval(tick);const sc=ans.reduce((a,x,i)=>a+(x===QS[i].ans?1:0),0),p=PR[id]||{};
+  PR[id]=Object.assign(p,{best:Math.max(p.best??0,sc),last:sc,at:Date.now()});saveP();
+  box.innerHTML='<div class="q"><div>'+esc(t('yourscore'))+'</div><div class="score">'+sc+' / '+QS.length+'</div><button class="btn p" id="again">'+esc(t('retry'))+'</button></div>'+QS.map((q,i)=>{const b=q[L]||q.hi;return '<div class="q"><div class="qt">'+(i+1)+'. '+esc(b.q)+'</div>'+b.opts.map((o,j)=>'<div class="opt '+(j===q.ans?'ok':(j===ans[i]?'bad':''))+'"><b>'+'ABCDE'[j]+'.</b><span>'+esc(o)+'</span></div>').join('')+'<div class="exp">'+esc(tl2(q.exp,L))+'</div></div>'}).join('');
+  $('again').onclick=()=>runTest(QS,id,L,box);scrollTo(0,0)};
+ $('sub').onclick=fin;$('sub2').onclick=fin;
+ const tk=()=>{const r=Math.max(0,end-Date.now()),m=Math.floor(r/60000),s=Math.floor(r%60000/1000);if(!$('tm')){clearInterval(tick);return}$('tm').textContent=m+':'+String(s).padStart(2,'0');if(r<=0)fin()};
+ clearInterval(tick);tick=setInterval(tk,500);tk();
+}
+function progV(){const ids=Object.keys(PR).filter(id=>IDX.chapters.some(c=>c.id===id));
+ let h='<h2>'+esc(t('progress'))+'</h2>';
+ if(!ids.length)return h+'<p>'+esc(t('noprog'))+'</p>';
+ h+='<div class="tw"><table class="pr"><tr><th>'+esc(t('chap'))+'</th><th>'+esc(t('read'))+'</th><th>'+esc(t('best'))+'</th></tr>'+ids.sort((a,b)=>(PR[b].at||0)-(PR[a].at||0)).map(id=>{const c=IDX.chapters.find(x=>x.id===id),p=PR[id];return '<tr><td><a href="#c='+encodeURIComponent(id)+'">'+esc(tl(sec(c.section).title))+' · '+esc(c.title[cLang(c.section)])+'</a></td><td>'+(p.read?'✓':'')+'</td><td>'+(p.best!=null?p.best+'/'+c.nq:'')+'</td></tr>'}).join('')+'</table></div><p style="margin-top:16px"><button class="btn" id="rst">'+esc(t('reset'))+'</button></p>';
+ setTimeout(()=>{const b=$('rst');if(b)b.onclick=()=>{if(confirm(t('resetq'))){PR={};saveP();route()}}});return h}
+const nf=()=>'<h2>'+esc(t('notfound'))+'</h2><p><a href="#home">'+esc(t('home'))+'</a></p>';
+async function route(){
+ clearInterval(tick);const h=decodeURIComponent(location.hash.slice(1))||'home';let m;
+ try{
+  if(h==='home'){chrome('home');$('app').innerHTML=homeV()}
+  else if(h==='progress'){chrome('progress');$('app').innerHTML=progV()}
+  else if((m=h.match(/^s=(\w+)$/))){chrome('s='+m[1]);$('app').innerHTML=secV(m[1])}
+  else if((m=h.match(/^l=(\w+)\/(\w+)$/))){chrome('s='+m[1]);$('app').innerHTML=levelV(m[1],m[2])}
+  else if((m=h.match(/^c=([\w-]+)$/))){const c=IDX.chapters.find(x=>x.id===m[1]);chrome(c?'s='+c.section:'');await chapV(m[1],'notes')}
+  else{chrome('');$('app').innerHTML=nf()}
+ }catch(e){$('app').innerHTML='<p>'+esc(LANG==='en'?'Could not load. Please check your connection and refresh.':'लोड नहीं हो सका। इंटरनेट जाँचें और पेज दोबारा खोलें।')+'</p>'}
+ if(!/^c=/.test(h))scrollTo(0,0);
+}
+addEventListener('hashchange',route);
+(async()=>{try{[CAT,IDX]=await Promise.all([getJ('data/catalog.json'),getJ('data/index.json')])}catch(e){$('app').innerHTML='<p>लोड नहीं हो सका। Could not load.</p>';return}setLang(LANG)})();
+</script>
+</body>
+</html>
