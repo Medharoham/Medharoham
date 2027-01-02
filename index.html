@@ -157,8 +157,8 @@ function chrome(cur){
  $('foot').innerHTML='<p>'+esc(t('foot'))+'</p><p>'+esc(t('saved'))+'</p>';
 }
 const FOUNDERS=[
- {img:'img/sourabh-prasad.jpg',name:['सौरभ प्रसाद','Sourabh Prasad'],q:[['एम.ए. (इतिहास)','M.A. (History)'],['जेटेट उत्तीर्ण','JTET Qualified'],['जेपीएससी प्रारंभिक परीक्षा उत्तीर्ण, मुख्य परीक्षा दी','JPSC Pre Qualified and Mains Given']]},
- {img:'img/deepika-kumari.jpg',name:['दीपिका कुमारी','Deepika Kumari'],q:[['एम.ए. (अर्थशास्त्र)','M.A. (Economics)'],['जेटेट उत्तीर्ण','JTET Qualified']]}
+ {img:'img/deepika-kumari.jpg',name:['दीपिका कुमारी','Deepika Kumari'],q:[['एम.ए. (अर्थशास्त्र)','M.A. (Economics)'],['जेटेट उत्तीर्ण','JTET Qualified']]},
+ {img:'img/sourabh-prasad.jpg',name:['सौरभ प्रसाद','Sourabh Prasad'],q:[['एम.ए. (इतिहास)','M.A. (History)'],['जेटेट उत्तीर्ण','JTET Qualified'],['जेपीएससी प्रारंभिक परीक्षा उत्तीर्ण, मुख्य परीक्षा दी','JPSC Pre Qualified and Mains Given']]}
 ];
 const pick=a=>a[LANG==='en'?1:0];
 function foundersV(){return '<section class="fd" id="founders"><h2>'+esc(t('founders'))+'</h2><div class="fdg">'+FOUNDERS.map(f=>'<div class="fdc"><img src="'+f.img+'" alt="'+esc(pick(f.name))+'" width="140" height="140" loading="lazy"><h3>'+esc(pick(f.name))+'</h3><ul>'+f.q.map(x=>'<li>'+esc(pick(x))+'</li>').join('')+'</ul></div>').join('')+'</div></section>'}
