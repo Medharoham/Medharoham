@@ -76,6 +76,7 @@ a.card:hover{border-color:var(--brand);box-shadow:0 2px 10px #0000000f}
 .timer{font-weight:800;font-variant-numeric:tabular-nums;font-size:20px}
 .score{font-size:28px;font-weight:800;color:var(--brand2)}
 .note{color:var(--mute);font-size:14.5px}
+.fd{margin-top:28px}.fd h2{margin-bottom:12px}.fdg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.fdc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}.fdc img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:3px solid var(--brand);display:block;margin:0 auto 10px}.fdc h3{margin:4px 0 6px}.fdc ul{list-style:none;padding:0;margin:0;color:var(--mute);font-size:15px;line-height:1.6}
 footer{max-width:1100px;margin:0 auto;padding:20px 14px 30px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 table.pr{border-collapse:collapse;width:100%}table.pr td,table.pr th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left}
 @media(max-width:640px){.bar{top:118px}}
@@ -118,6 +119,7 @@ const UI={
  saved:['आपकी प्रगति इसी ब्राउज़र में सहेजी जाती है।','Your progress is saved in this browser.'],
  notfound:['यह पेज नहीं मिला।','Page not found.'],left:['शेष समय','Time left'],answered:['उत्तर दिए','Answered'],
  foot:['मेधारोहम् झारखंड के विद्यार्थियों के लिए एक निःशुल्क अध्ययन साइट है। यह झारखंड अधिविद्य परिषद (JAC), जेपीएससी या जेएसएससी से संबद्ध नहीं है।','Medharoham is a free study site for Jharkhand students. It is not affiliated with the Jharkhand Academic Council (JAC), JPSC or JSSC.'],
+ founders:['संस्थापक','Founders'],
  chap:['अध्याय','Chapter'],reset:['प्रगति मिटाएँ','Clear progress'],resetq:['क्या आप इस ब्राउज़र की पूरी प्रगति मिटाना चाहते हैं?','Clear all progress saved in this browser?']
 };
 const t=k=>(UI[k]||[k,k])[LANG==='en'?1:0];
@@ -154,10 +156,16 @@ function chrome(cur){
  $('nav').innerHTML=[['home',t('home')],...CAT.sections.map(s=>['s='+s.id,tl(s.title)]),['progress',t('progress')]].map(([h,x])=>'<a href="#'+h+'"'+(cur===h?' aria-current="page"':'')+'>'+esc(x)+'</a>').join('');
  $('foot').innerHTML='<p>'+esc(t('foot'))+'</p><p>'+esc(t('saved'))+'</p>';
 }
+const FOUNDERS=[
+ {img:'img/sourabh-prasad.jpg',name:['सौरभ प्रसाद','Sourabh Prasad'],q:[['एम.ए. (इतिहास)','M.A. (History)'],['जेटेट उत्तीर्ण','JTET Qualified'],['जेपीएससी प्रारंभिक परीक्षा उत्तीर्ण, मुख्य परीक्षा दी','JPSC Pre Qualified and Mains Given']]},
+ {img:'img/deepika-kumari.jpg',name:['दीपिका कुमारी','Deepika Kumari'],q:[['एम.ए. (अर्थशास्त्र)','M.A. (Economics)'],['जेटेट उत्तीर्ण','JTET Qualified']]}
+];
+const pick=a=>a[LANG==='en'?1:0];
+function foundersV(){return '<section class="fd" id="founders"><h2>'+esc(t('founders'))+'</h2><div class="fdg">'+FOUNDERS.map(f=>'<div class="fdc"><img src="'+f.img+'" alt="'+esc(pick(f.name))+'" width="140" height="140" loading="lazy"><h3>'+esc(pick(f.name))+'</h3><ul>'+f.q.map(x=>'<li>'+esc(pick(x))+'</li>').join('')+'</ul></div>').join('')+'</div></section>'}
 function homeV(){
  const n=IDX.chapters.length,q=IDX.chapters.reduce((a,c)=>a+c.nq,0);
  return '<div class="hero"><h1>मेधारोहम्</h1><h2 style="font-weight:600">'+esc(t('tag'))+'</h2><p>'+esc(t('intro'))+'</p><p><span class="pill">'+n+' '+esc(t('chapters'))+'</span><span class="pill">'+q+' '+esc(t('questions'))+'</span></p></div><div class="grid">'+
- CAT.sections.map(s=>{const k=chOf(s.id).length;return '<a class="card" href="#s='+s.id+'"><h3>'+esc(tl(s.title))+'</h3><p>'+esc(tl(s.blurb))+'</p><div class="k">'+k+' '+esc(t('chapters'))+'</div></a>'}).join('')+'</div>';
+ CAT.sections.map(s=>{const k=chOf(s.id).length;return '<a class="card" href="#s='+s.id+'"><h3>'+esc(tl(s.title))+'</h3><p>'+esc(tl(s.blurb))+'</p><div class="k">'+k+' '+esc(t('chapters'))+'</div></a>'}).join('')+'</div>'+foundersV();
 }
 function secV(sid){const s=sec(sid);if(!s)return nf();
  let h='<div class="crumb"><a href="#home">'+esc(t('home'))+'</a> › '+esc(tl(s.title))+'</div><h2>'+esc(tl(s.title))+'</h2><p>'+esc(tl(s.blurb))+(s.langs.length===1&&LANG==='en'?' '+esc(t('hionly')):'')+'</p><div class="grid">';
