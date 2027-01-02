@@ -140,7 +140,7 @@ function md(src){
    out.push(h+'</tbody></table></div>');continue}
   if(/^- /.test(l)){let h='<ul>';while(i<L.length&&/^- /.test(L[i]))h+='<li>'+inl(L[i++].slice(2))+'</li>';out.push(h+'</ul>');continue}
   if(!l.trim()){i++;continue}
-  let p=[];while(i<L.length&&L[i].trim()&&!/^(##|\||- |&gt;|\d+\. )/.test(L[i]))p.push(inl(L[i++]));out.push('<p>'+p.join('<br>')+'</p>')}
+  let p=[];while(i<L.length&&L[i].trim()&&!/^(##|\||- |&gt;|\d+\. )/.test(L[i]))p.push(inl(L[i++]));if(!p.length)p.push(inl(L[i++]));out.push('<p>'+p.join('<br>')+'</p>')}
  return out.join('');
 }
 async function getJ(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(u);return r.json()}
